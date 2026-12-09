@@ -1,0 +1,14 @@
+target/
+.mvn/wrapper/maven-wrapper.jar
+src/main/resources/static/
+.env
+*.env
+!.env.example
+
+### IDEs ###
+.idea
+*.iml
+.vscode/
+.classpath
+.project
+.settings

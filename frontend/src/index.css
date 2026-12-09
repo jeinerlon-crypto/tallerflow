@@ -1,0 +1,39 @@
+:root {
+  /* Paleta de colores (Optimizada para UI) */
+  --primario: #0033cc;
+  --secundario: #d91106;
+  --terciario: #ffffff;
+  
+  /* Nuevos neutros más limpios */
+  --fondo: #f3f4f6; /* Gris ultra claro y moderno */
+  --fondo-tarjeta-core: #f8fafc; /* Para resaltar las medidas */
+  --titulos: #111827; /* Casi negro, pero más suave a la vista */
+  --texto: #4b5563; /* Gris oscuro para lectura prolongada */
+  --texto-claro: #9ca3af; /* Para fechas y labels */
+  --borde: #e5e7eb; /* Gris neutro para separaciones */
+}
+
+body {
+  margin: 0;
+  background-color: var(--fondo);
+  color: var(--texto);
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+/* Títulos por defecto en negro como en el tablero */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--titulos);
+  font-weight: bold;
+  margin: 0 0 15px 0;
+}
